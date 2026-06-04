@@ -1,42 +1,45 @@
 .accessibility-bar {
-  background: #E2E8F0;
+  background: #D1D1D1;
   padding: 0.5rem 1.5rem;
   display: flex;
   gap: 0.8rem;
   flex-wrap: wrap;
   justify-content: flex-end;
   align-items: center;
-  border-bottom: 1px solid var(--border-light);
+  border-bottom: 1px solid #B0B0B0;
   font-size: 0.85rem;
 }
 
 .accessibility-label {
-  color: var(--text-medium);
   font-weight: 500;
   margin-right: 0.5rem;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .access-btn {
-  background: var(--bg-white);
-  border: 1px solid var(--secondary-gray);
+  background: #E0E0E0;
+  border: 1px solid #6B6B6B;
   padding: 0.35rem 0.8rem;
   cursor: pointer;
   font-family: var(--font-base);
-  color: var(--text-dark);
   border-radius: 3px;
   font-size: 0.85rem;
   transition: all 0.15s;
   white-space: nowrap;
+  color: transparent;
+  background-color: #E0E0E0;
 }
 
 .access-btn:hover {
-  background: #EDF2F7;
+  background: #D1D1D1;
 }
 
 .access-btn.active {
-  background: var(--primary-navy);
-  color: white;
-  border-color: var(--primary-navy);
+  background: #4A4A4A;
+  border-color: #4A4A4A;
+  color: transparent;
 }
 
 /* Размеры шрифта через CSS-переменную */

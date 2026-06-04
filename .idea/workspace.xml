@@ -4,7 +4,28 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="358565fc-71bb-4db9-99bf-55d30cefc299" name="Changes" comment="1 commit" />
+    <list default="true" id="358565fc-71bb-4db9-99bf-55d30cefc299" name="Changes" comment="1 commit">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/about.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/about.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/accessibility.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/accessibility.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/appointment.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/appointment.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/components.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/components.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/contacts.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/contacts.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/departments.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/departments.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/documents.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/documents.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/home.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/home.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/layout.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/layout.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/patients.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/patients.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/reset.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/reset.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/responsive.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/responsive.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/about.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/about.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/appointment.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/appointment.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/contacts.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/contacts.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/departments.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/departments.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/documents.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/documents.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pages/patients.html" beforeDir="false" afterPath="$PROJECT_DIR$/pages/patients.html" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -26,8 +47,10 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python.generate_structure_2.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "master",
-    "last_opened_file_path": "C:/Users/Umi.R/Desktop/hospital_2"
+    "last_opened_file_path": "C:/Users/Umi.R/Desktop/hospital_2",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable"
   }
 }]]></component>
   <component name="SharedIndexes">

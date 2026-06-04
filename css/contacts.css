@@ -1,13 +1,11 @@
-/* contacts.css — стили страницы "Контакты" с адаптивом */
+/* contacts.css — стили страницы "Контакты" */
 
-/* Защита */
 .content, .card, .contacts-main-grid, .transport-grid, .requisites-grid {
   max-width: 100%;
   box-sizing: border-box;
   overflow: hidden;
 }
 
-/* Контактная сетка */
 .contacts-main-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -21,7 +19,7 @@
 
 .contact-item {
   padding: 1rem 0;
-  border-bottom: 1px solid var(--border-light);
+  border-bottom: 1px solid #B0B0B0;
 }
 .contact-item:first-child { padding-top: 0; }
 .contact-item:last-child { border-bottom: none; padding-bottom: 0; }
@@ -29,37 +27,48 @@
 .contact-item h3 {
   margin: 0 0 0.3rem 0;
   font-size: 0.95rem;
-  color: var(--primary-navy);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .contact-item p {
   font-size: 0.9rem;
-  color: var(--text-dark);
   margin: 0 0 0.2rem 0;
   line-height: 1.5;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .contact-item a {
-  color: var(--primary-navy);
-  text-decoration: underline;
   font-size: 0.9rem;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
+  text-decoration: underline;
 }
 
 .contact-phone {
   font-size: 1.1rem;
   font-weight: 700;
-  color: var(--primary-navy);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 .contact-phone.emergency {
-  color: var(--alert-red);
   font-size: 1.3rem;
+  color: transparent;
+  background-color: #F0F0F0;
 }
 
 .contact-note {
   font-size: 0.8rem;
-  color: var(--secondary-gray);
   font-style: italic;
   margin-top: 0.3rem;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 /* Карта */
@@ -72,21 +81,22 @@
 .contact-map-large {
   width: 100%;
   height: 350px;
-  object-fit: cover;
-  background: #E8ECF2;
-  border: 1px solid var(--border-light);
+  background: #9CA3AF;
+  border: 1px solid #B0B0B0;
 }
 
 .map-legend {
   padding: 1.2rem;
-  background: #FAFBFC;
-  border: 1px solid var(--border-light);
+  background: #D1D1D1;
+  border: 1px solid #B0B0B0;
 }
 
 .map-legend h3 {
   margin: 0 0 0.8rem 0;
   font-size: 0.9rem;
-  color: var(--primary-navy);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .map-legend ul {
@@ -97,9 +107,11 @@
 
 .map-legend ul li {
   font-size: 0.85rem;
-  color: var(--text-medium);
   padding: 0.3rem 0;
   line-height: 1.4;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 /* Транспорт */
@@ -110,17 +122,16 @@
 }
 
 .transport-card {
-  border: 1px solid var(--border-light);
-  background: var(--bg-white);
+  border: 1px solid #B0B0B0;
+  background: #D1D1D1;
   overflow: hidden;
 }
 
 .transport-image {
   width: 100%;
   height: 200px;
-  object-fit: cover;
-  background: #E8ECF2;
-  border-bottom: 1px solid var(--border-light);
+  background: #9CA3AF;
+  border-bottom: 1px solid #B0B0B0;
 }
 
 .transport-content {
@@ -130,7 +141,9 @@
 .transport-content h3 {
   margin: 0 0 0.8rem 0;
   font-size: 1rem;
-  color: var(--primary-navy);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .transport-content ul {
@@ -141,10 +154,11 @@
 
 .transport-content ul li {
   font-size: 0.9rem;
-  color: var(--text-medium);
   padding: 0.4rem 0;
-  border-bottom: 1px dotted var(--border-light);
+  border-bottom: 1px dotted #B0B0B0;
   line-height: 1.5;
+  color: transparent;
+  background-color: #F0F0F0;
 }
 .transport-content ul li:last-child { border-bottom: none; }
 
@@ -158,9 +172,10 @@
 .requisites-column h3 {
   margin: 0 0 1rem 0;
   font-size: 1rem;
-  color: var(--primary-navy);
-  border-bottom: 1px solid var(--border-light);
+  border-bottom: 1px solid #B0B0B0;
   padding-bottom: 0.5rem;
+  color: transparent;
+  background-color: #F0F0F0;
 }
 
 .requisite-row {
@@ -173,23 +188,29 @@
 .req-label {
   font-size: 0.8rem;
   font-weight: 600;
-  color: var(--secondary-gray);
   text-transform: uppercase;
   letter-spacing: 0.5px;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .req-value {
   font-size: 0.9rem;
-  color: var(--text-dark);
   font-weight: 500;
   line-height: 1.5;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .requisites-note {
   font-size: 0.85rem;
-  color: var(--secondary-gray);
   font-style: italic;
   margin-top: 1rem;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 /* Таблица приёма */
@@ -201,8 +222,8 @@
 }
 
 .reception-table thead {
-  background: var(--primary-navy);
-  color: white;
+  background: #4A4A4A;
+  color: transparent;
 }
 
 .reception-table th {
@@ -210,18 +231,17 @@
   text-align: left;
   font-weight: 600;
   font-size: 0.8rem;
+  background-color: #4A4A4A;
+  color: transparent;
 }
 
 .reception-table td {
   padding: 0.7rem 0.8rem;
-  border-bottom: 1px solid var(--border-light);
-  color: var(--text-medium);
+  border-bottom: 1px solid #B0B0B0;
   font-size: 0.85rem;
   line-height: 1.4;
-}
-
-.reception-table tbody tr:nth-child(even) {
-  background: #FAFBFC;
+  background-color: #F0F0F0;
+  color: transparent;
 }
 
 /* Адаптив */
@@ -273,4 +293,20 @@
     padding: 0.5rem 0.6rem;
     font-size: 0.75rem;
   }
+}
+
+.contact-map-large {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: #9CA3AF;
+}
+.transport-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #9CA3AF;
+}
+.sidebar-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: #9CA3AF;
 }

@@ -1,10 +1,10 @@
 /* КАРТОЧКИ */
 .card {
-  background: var(--bg-white);
-  border: 1px solid var(--border-light);
+  background: #D1D1D1;
+  border: 1px solid #B0B0B0;
   padding: 1.8rem;
   margin-bottom: 2rem;
-  box-shadow: var(--shadow-sm);
+  box-shadow: none;
 }
 
 /* ЗАГОЛОВОК СТРАНИЦЫ */
@@ -14,8 +14,9 @@
 
 .page-header h2 {
   font-size: 1.6rem;
-  color: var(--primary-navy);
-  border-bottom: 1px solid var(--border-light);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   padding-bottom: 0.5rem;
   margin-bottom: 0.8rem;
   font-weight: 600;
@@ -23,7 +24,9 @@
 
 .page-subtitle {
   font-size: 0.95rem;
-  color: var(--secondary-gray);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   line-height: 1.5;
 }
 
@@ -40,6 +43,8 @@
   cursor: pointer;
   font-family: var(--font-base);
   transition: opacity 0.2s;
+  background-color: #6B6B6B;
+  color: transparent;
 }
 
 .btn:hover {
@@ -47,20 +52,19 @@
 }
 
 .btn-primary {
-  background: var(--primary-navy);
-  color: white;
-  border-color: var(--primary-navy);
+  background: #6B6B6B;
+  border-color: #4A4A4A;
 }
 
 .btn-outline {
   background: transparent;
-  color: var(--primary-navy);
-  border: 1px solid var(--primary-navy);
+  border: 1px solid #6B6B6B;
+  color: transparent;
 }
 
 .btn-red {
-  background: var(--alert-red);
-  color: white;
+  background: #737373;
+  color: transparent;
 }
 
 .btn-sm {
@@ -68,14 +72,14 @@
   font-size: 0.8rem;
 }
 
-/* ЗАГЛУШКИ КАРТИНОК */
+/* ЗАГЛУШКИ КАРТИНОК – используется общий стиль .img-mock */
 .img-placeholder {
-  background: #E2E8F0;
-  border: 1px solid #CBD5E0;
+  background: #9CA3AF;
+  border: 1px solid #B0B0B0;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #718096;
+  color: transparent;
   font-size: 0.85rem;
   text-align: center;
   overflow: hidden;
@@ -88,7 +92,7 @@
   bottom: 6px;
   right: 10px;
   font-size: 0.65rem;
-  color: #A0AEC0;
+  color: transparent;
   background: rgba(255,255,255,0.7);
   padding: 2px 6px;
   border-radius: 2px;
@@ -97,7 +101,9 @@
 /* ФОРМА */
 .form-subtitle {
   margin-bottom: 1rem;
-  color: var(--secondary-gray);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   font-size: 1rem;
 }
 
@@ -118,7 +124,9 @@ label {
   font-weight: 600;
   font-size: 0.9rem;
   margin-bottom: 0.3rem;
-  color: var(--text-medium);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 input[type="text"],
@@ -129,11 +137,12 @@ select,
 textarea {
   width: 100%;
   padding: 0.7rem;
-  border: 1px solid var(--border-light);
+  border: 1px solid #B0B0B0;
   font-family: var(--font-base);
-  background: #FAFBFC;
+  background: #F0F0F0;
   border-radius: 3px;
   font-size: 1rem;
+  color: transparent;
 }
 
 input[type="file"] {
@@ -148,7 +157,9 @@ textarea {
 
 small {
   display: block;
-  color: var(--secondary-gray);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   font-size: 0.8rem;
   margin-top: 0.2rem;
 }
@@ -184,21 +195,23 @@ small {
 .form-result:not(:empty) {
   margin-top: 1rem;
   padding: 1rem;
-  background: #F0FFF4;
-  border: 1px solid var(--safe-green);
-  color: var(--safe-green);
+  background: #F0F0F0;
+  border: 1px solid #7A7A7A;
+  color: transparent;
 }
 
 .error-msg {
-  color: var(--alert-red);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   font-size: 0.8rem;
   margin-top: 0.2rem;
   display: none;
 }
 
 .input-error {
-  border-color: var(--alert-red) !important;
-  background: #FFF5F5 !important;
+  border-color: #737373 !important;
+  background: #F0F0F0 !important;
 }
 
 /* ЧЕКБОКСЫ */
@@ -224,12 +237,12 @@ small {
   flex-shrink: 0;
   width: 20px;
   height: 20px;
-  border: 2px solid var(--secondary-gray);
+  border: 2px solid #6B6B6B;
   border-radius: 3px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--bg-white);
+  background: #E0E0E0;
   transition: all 0.15s;
   margin-top: 1px;
 }
@@ -240,8 +253,8 @@ small {
 }
 
 .custom-checkbox input:checked ~ .checkmark {
-  background: var(--primary-navy);
-  border-color: var(--primary-navy);
+  background: #6B6B6B;
+  border-color: #4A4A4A;
 }
 
 .custom-checkbox input:checked ~ .checkmark svg {
@@ -250,7 +263,9 @@ small {
 
 .checkbox-text {
   font-size: 0.9rem;
-  color: var(--text-medium);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   line-height: 1.4;
   user-select: none;
 }
@@ -263,7 +278,9 @@ small {
 
 .table-note {
   font-size: 0.85rem;
-  color: var(--secondary-gray);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   font-style: italic;
   margin-top: 0.8rem;
 }
@@ -275,32 +292,40 @@ small {
 
 .policy-block p {
   font-size: 0.95rem;
-  color: var(--text-dark);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   margin-bottom: 1rem;
 }
 
 .policy-block h3 {
   font-size: 1.05rem;
-  color: var(--primary-navy);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   margin: 1.5rem 0 0.8rem 0;
 }
 
 .policy-block ul {
-  list-style: disc;
-  padding-left: 1.5rem;
+  list-style: none;
+  padding-left: 0;
   margin-bottom: 1rem;
 }
 
 .policy-block ul li {
   font-size: 0.9rem;
-  color: var(--text-dark);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   line-height: 1.6;
   margin-bottom: 0.4rem;
 }
 
 .section-intro {
   font-size: 0.9rem;
-  color: var(--secondary-gray);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   margin-bottom: 1.5rem;
   line-height: 1.6;
 }

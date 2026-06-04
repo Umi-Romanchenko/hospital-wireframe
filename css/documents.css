@@ -1,6 +1,5 @@
-/* documents.css — стили страницы "Документы" с адаптивом */
+/* documents.css — стили страницы "Документы" */
 
-/* Защита */
 .content, .card, .document-block, .policy-block, .inspection-list, .volume-grid {
   max-width: 100%;
   box-sizing: border-box;
@@ -17,9 +16,8 @@
 .document-preview-img {
   width: 100%;
   height: 380px;
-  object-fit: contain;
-  background: #E8ECF2;
-  border: 1px solid var(--border-light);
+  background: #9CA3AF;
+  border: 1px solid #B0B0B0;
 }
 
 .document-info {
@@ -37,26 +35,33 @@
 .doc-label {
   font-size: 0.8rem;
   font-weight: 600;
-  color: var(--secondary-gray);
   text-transform: uppercase;
   letter-spacing: 0.5px;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .doc-value {
   font-size: 0.95rem;
   font-weight: 500;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .doc-note {
   font-size: 0.85rem;
-  color: var(--secondary-gray);
   font-style: italic;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .works-list {
   margin-top: 2rem;
   padding-top: 1.5rem;
-  border-top: 1px solid var(--border-light);
+  border-top: 1px solid #B0B0B0;
 }
 
 .works-grid {
@@ -66,13 +71,16 @@
 }
 
 .works-grid ul {
-  list-style: disc;
-  padding-left: 1.5rem;
+  list-style: none;
+  padding-left: 0;
 }
 
 .works-grid li {
   font-size: 0.9rem;
   padding: 0.3rem 0;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .policy-block {
@@ -82,32 +90,41 @@
 .policy-block p {
   font-size: 0.95rem;
   margin-bottom: 1rem;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .policy-block h3 {
   font-size: 1.05rem;
-  color: var(--primary-navy);
   margin: 1.5rem 0 0.8rem 0;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .policy-block ul {
-  list-style: disc;
-  padding-left: 1.5rem;
+  list-style: none;
+  padding-left: 0;
   margin-bottom: 1rem;
 }
 
 .policy-block ul li {
   font-size: 0.9rem;
   margin-bottom: 0.4rem;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .section-intro {
   font-size: 0.9rem;
-  color: var(--secondary-gray);
   margin-bottom: 1.5rem;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
-/* Таблицы с горизонтальной прокруткой */
 .table-wrapper {
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
@@ -118,33 +135,29 @@
   width: 100%;
   border-collapse: collapse;
   font-size: 0.85rem;
-  white-space: nowrap;        /* запрещаем перенос текста внутри ячеек */
 }
 
 .staff-table thead {
-  background: var(--primary-navy);
-  color: white;
+  background: #4A4A4A;
+  color: transparent;
 }
 
 .staff-table th,
 .staff-table td {
   padding: 0.7rem 0.8rem;
   text-align: left;
-  border-bottom: 1px solid var(--border-light);
-}
-
-/* Для маленьких экранов таблица будет прокручиваться */
-@media (max-width: 768px) {
-  .staff-table {
-    font-size: 0.8rem;
-  }
+  border-bottom: 1px solid #B0B0B0;
+  background-color: #F0F0F0;
+  color: transparent;
 }
 
 .table-note {
   font-size: 0.85rem;
-  color: var(--secondary-gray);
   font-style: italic;
   margin-top: 0.8rem;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .inspection-list {
@@ -154,13 +167,13 @@
 }
 
 .inspection-item {
-  border: 1px solid var(--border-light);
+  border: 1px solid #B0B0B0;
 }
 
 .inspection-header {
-  background: #FAFBFC;
+  background: #D1D1D1;
   padding: 1.2rem 1.5rem;
-  border-bottom: 1px solid var(--border-light);
+  border-bottom: 1px solid #B0B0B0;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -169,6 +182,9 @@
 .inspection-header h3 {
   margin: 0;
   font-size: 1rem;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .inspection-body {
@@ -183,20 +199,35 @@
 }
 
 .volume-card {
-  border: 1px solid var(--border-light);
+  border: 1px solid #B0B0B0;
   padding: 1.2rem;
-  background: #FAFBFC;
+  background: #D1D1D1;
   text-align: center;
 }
 
 .nok-block {
   padding: 1.5rem;
-  background: #FAFBFC;
-  border: 1px solid var(--border-light);
+  background: #D1D1D1;
+  border: 1px solid #B0B0B0;
 }
 
 .nok-block p {
   margin-bottom: 1rem;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
+}
+
+.inspection-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.inspection-body .btn-sm {
+  white-space: nowrap;
 }
 
 /* Адаптив */
@@ -226,16 +257,8 @@
   }
 }
 
-/* ... прежние стили ... */
-
-.inspection-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 1rem;
-}
-
-.inspection-body .btn-sm {
-  white-space: nowrap;
+.document-preview-img {
+  width: 100%;
+  aspect-ratio: 3 / 4;       /* или 1/1 для квадратных сканов */
+  background: #9CA3AF;
 }

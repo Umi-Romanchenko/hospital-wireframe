@@ -1,6 +1,5 @@
-/* about.css — стили страницы "О госпитале" */
+/* about.css — стили страницы "О госпитале" (макет) */
 
-/* ===== ЗАЩИТА ОТ ВЫХОДА ЗА ЭКРАН ===== */
 .content,
 .card,
 .about-section,
@@ -34,20 +33,21 @@
 
 .about-img {
   width: 100%;
-  height: auto;
+  aspect-ratio: 16 / 9;          /* широкое историческое фото */
   max-height: 400px;
-  object-fit: contain;
-  background: #E8ECF2;
   display: block;
   max-width: 100%;
+  background: #9CA3AF;
 }
 
 .about-text p {
   font-size: 0.95rem;
-  color: var(--text-dark);
   line-height: 1.7;
   margin-bottom: 1rem;
   word-wrap: break-word;
+  color: transparent;
+  background-color: #FFFFFF;      /* белый текст-блок */
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .about-text p:last-child {
@@ -64,18 +64,16 @@
 .manager-card {
   display: flex;
   gap: 2rem;
-  border: 1px solid var(--border-light);
+  border: 1px solid #B0B0B0;
   padding: 1.5rem;
-  background: #FAFBFC;
+  background: #D1D1D1;
   align-items: flex-start;
 }
 
 .manager-photo {
   width: 160px;
-  height: auto;
-  max-height: 200px;
-  object-fit: contain;
-  background: #E8ECF2;
+  aspect-ratio: 3 / 4;           /* портретное фото */
+  background: #9CA3AF;
   flex-shrink: 0;
   max-width: 100%;
 }
@@ -85,28 +83,19 @@
   min-width: 0;
 }
 
-.manager-info h3 {
-  margin: 0 0 0.3rem 0;
-  font-size: 1.15rem;
-  color: var(--primary-navy);
-  word-wrap: break-word;
-}
-
-.manager-position {
-  font-size: 0.95rem;
-  font-weight: 600;
-  color: var(--text-dark);
-  margin-bottom: 0.3rem;
-}
-
+.manager-info h3,
+.manager-position,
 .manager-rank,
 .manager-degree,
 .manager-specialty,
 .manager-phone,
 .manager-hours {
-  font-size: 0.9rem;
-  color: var(--secondary-gray);
-  margin-bottom: 0.2rem;
+  color: transparent;
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #A0A0A0;
+  margin: 0 0 0.3rem 0;
+  padding: 0.2em 0;
+  font-size: 0.95rem;
 }
 
 /* Структура */
@@ -117,214 +106,93 @@
 }
 
 .structure-block {
-  border: 1px solid var(--border-light);
+  border: 1px solid #B0B0B0;
   padding: 1.5rem;
-  background: #FAFBFC;
+  background: #D1D1D1;
 }
 
-.structure-block h3 {
-  margin: 0 0 1rem 0;
-  font-size: 1rem;
-  border-bottom: 1px solid var(--border-light);
-  padding-bottom: 0.5rem;
-}
-
-.structure-block ul {
-  list-style: none;
-  padding: 0;
-}
-
-.structure-block ul li {
-  font-size: 0.9rem;
-  padding: 0.35rem 0;
-  border-bottom: 1px dotted var(--border-light);
-  word-wrap: break-word;
-}
-
-/* Ссылки в структуре — анимация как на главной */
+.structure-block h3,
+.structure-block ul li,
 .structure-block ul li a {
-  text-decoration: none;
-  color: var(--primary-navy);
-  font-weight: 500;
-  display: inline-block;
-  padding: 0.3rem 0.8rem;
-  margin: -0.3rem -0.8rem;         /* компенсация, чтобы не ломать поток */
-  border-left: 3px solid transparent;
-  transition: all 0.2s ease;
-}
-
-.structure-block ul li a:hover {
-  color: #0d1b2a;
-  background: #F0F4FA;
-  border-left-color: var(--primary-navy);
-  padding-left: 1.2rem;
+  color: transparent;
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 /* Вакансии */
-.vacancy-intro {
-  font-size: 0.95rem;
-  margin-bottom: 1.5rem;
-}
-
-.table-wrapper {
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-  max-width: 100%;
-}
-
-.vacancy-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 0.9rem;
-}
-
-.vacancy-table thead {
-  background: var(--primary-navy);
-  color: white;
+.vacancy-intro,
+.vacancy-contact {
+  color: transparent;
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .vacancy-table th,
 .vacancy-table td {
-  padding: 0.8rem 1rem;
-  text-align: left;
-  border-bottom: 1px solid var(--border-light);
-}
-
-.vacancy-contact {
-  font-size: 0.85rem;
-  color: var(--secondary-gray);
-  font-style: italic;
-  margin-top: 0.8rem;
+  background-color: #FFFFFF;
+  color: transparent;
+  border-bottom: 1px solid #B0B0B0;
 }
 
 /* Антикоррупция */
-.anti-corruption-contacts {
-  margin-top: 1.5rem;
-  padding: 1.5rem;
-  border: 1px solid var(--border-light);
-  background: #FAFBFC;
-}
-
-.anti-corruption-contacts h3 {
-  margin: 0 0 1rem 0;
-  font-size: 1rem;
-  color: var(--primary-navy);
-}
-
-.anti-corruption-contacts ul {
-  list-style: none;
-  padding: 0;
-  margin: 0 0 1rem 0;
-}
-
+.anti-corruption-contacts h3,
 .anti-corruption-contacts ul li {
-  font-size: 0.9rem;
-  color: var(--text-medium);
-  padding: 0.3rem 0;
-  word-wrap: break-word;
+  color: transparent;
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #A0A0A0;
 }
 
-/* ===== АДАПТИВ (увеличенные фото) ===== */
+/* ===== АДАПТИВ (только aspect-ratio и width меняются) ===== */
 @media (max-width: 1200px) {
   .about-section { gap: 1.5rem; }
-  .about-img { max-height: 350px; }
-  .manager-photo { width: 140px; }
+  .about-img { max-height: 350px; aspect-ratio: 16/9; }
+  .manager-photo { width: 140px; aspect-ratio: 3/4; }
   .structure-grid { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
 }
 
 @media (max-width: 992px) {
-  .about-section {
-    grid-template-columns: 1fr;
-    gap: 1.2rem;
-  }
+  .about-section { grid-template-columns: 1fr; gap: 1.2rem; }
   .about-img { max-height: 300px; }
-  .manager-card {
-    flex-wrap: wrap;
-    gap: 1rem;
-    padding: 1.2rem;
-  }
-  .manager-photo {
-    width: 120px;
-    max-height: 160px;
-    margin-right: auto;
-  }
+  .manager-card { flex-wrap: wrap; gap: 1rem; padding: 1.2rem; }
+  .manager-photo { width: 120px; }
   .manager-info { flex: 1 1 auto; }
-  .manager-info h3 { font-size: 1.05rem; }
-  .manager-position { font-size: 0.9rem; }
-  .manager-rank,
-  .manager-degree,
-  .manager-specialty,
-  .manager-phone,
-  .manager-hours { font-size: 0.85rem; }
   .structure-grid { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
 }
 
 @media (max-width: 768px) {
   .about-img { max-height: 260px; }
   .about-text p { font-size: 0.9rem; }
-  .manager-card {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 1rem;
-  }
-  .manager-photo {
-    width: 140px;
-    max-height: 180px;
-    margin: 0;
-  }
-  .manager-info h3 { font-size: 1rem; }
+  .manager-card { flex-direction: column; align-items: flex-start; padding: 1rem; }
+  .manager-photo { width: 140px; }
   .structure-grid { grid-template-columns: 1fr; }
-  .vacancy-table th,
-  .vacancy-table td { padding: 0.6rem 0.7rem; font-size: 0.85rem; }
 }
 
 @media (max-width: 576px) {
   .about-img { max-height: 220px; }
-  .manager-photo {
-    width: 130px;
-    max-height: 170px;
-  }
-  .manager-info h3 { font-size: 0.95rem; }
-  .manager-position { font-size: 0.85rem; }
-  .manager-rank,
-  .manager-degree,
-  .manager-specialty,
-  .manager-phone,
-  .manager-hours { font-size: 0.8rem; }
-  .about-text p { font-size: 0.85rem; }
+  .manager-photo { width: 130px; }
 }
 
 @media (max-width: 480px) {
   .about-img { max-height: 180px; }
-  .manager-photo {
-    width: 120px;
-    max-height: 160px;
-  }
-  .manager-info h3 { font-size: 0.9rem; }
-  .manager-position { font-size: 0.8rem; }
-  .manager-rank,
-  .manager-degree,
-  .manager-specialty,
-  .manager-phone,
-  .manager-hours { font-size: 0.75rem; }
-  .vacancy-table th,
-  .vacancy-table td { padding: 0.4rem 0.5rem; font-size: 0.75rem; }
-  .anti-corruption-contacts { padding: 1rem; }
+  .manager-photo { width: 120px; }
 }
 
 @media (max-width: 320px) {
   .about-img { max-height: 150px; }
-  .manager-photo {
-    width: 100px;
-    max-height: 140px;
-  }
-  .manager-info h3 { font-size: 0.85rem; }
-  .manager-position { font-size: 0.75rem; }
-  .manager-rank,
-  .manager-degree,
-  .manager-specialty,
-  .manager-phone,
-  .manager-hours { font-size: 0.7rem; }
-  .about-text p { font-size: 0.8rem; }
-  .structure-block { padding: 0.8rem; }
+  .manager-photo { width: 100px; }
 }
+
+.about-img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 400px;
+  display: block;
+}
+
+.manager-photo {
+  width: 160px;
+  aspect-ratio: 3 / 4;
+  background: #9CA3AF;
+  flex-shrink: 0;
+}
+/* в адаптиве меняю только width, aspect-ratio остается */

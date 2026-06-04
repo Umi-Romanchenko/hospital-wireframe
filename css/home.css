@@ -2,8 +2,8 @@
 
 /* ГЕРО-БАННЕР */
 .hero-banner {
-  background: linear-gradient(135deg, var(--primary-navy) 0%, #2A4365 100%);
-  color: white;
+  background: #858585;
+  color: transparent;
   padding: 2.5rem;
   margin-bottom: 2rem;
   border-radius: 4px;
@@ -13,8 +13,9 @@
 }
 
 .hero-text h2 {
-  color: white;
-  border-bottom: none;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   margin-bottom: 0.8rem;
   font-size: 1.6rem;
 }
@@ -24,7 +25,9 @@
   margin-bottom: 1.5rem;
   font-size: 1rem;
   line-height: 1.6;
-  color: white;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .btn-hero {
@@ -35,8 +38,8 @@
   font-size: 1rem;
   border-radius: 3px;
   text-align: center;
-  background: white;
-  color: var(--alert-red);
+  background: #6B6B6B;
+  color: transparent;
   border: none;
   transition: opacity 0.2s;
   cursor: pointer;
@@ -49,10 +52,9 @@
 .hero-image {
   width: 300px;
   height: 200px;
-  object-fit: cover;
   flex-shrink: 0;
-  background: #2A4365;
-  border: 1px solid #4A5568;
+  background: #9CA3AF;
+  border: 1px solid #6B7280;
   border-radius: 4px;
 }
 
@@ -64,17 +66,16 @@
 }
 
 .advantage-item {
-  border: 1px solid var(--border-light);
-  background: var(--bg-white);
+  border: 1px solid #B0B0B0;
+  background: #D1D1D1;
   overflow: hidden;
 }
 
 .advantage-img {
   width: 100%;
   height: 160px;
-  object-fit: cover;
-  background: #E8ECF2;
   display: block;
+  background: #9CA3AF;
 }
 
 .advantage-text {
@@ -84,12 +85,16 @@
 .advantage-text h3 {
   margin: 0 0 0.5rem 0;
   font-size: 1.05rem;
-  color: var(--primary-navy);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .advantage-text p {
   font-size: 0.9rem;
-  color: var(--secondary-gray);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   line-height: 1.5;
   margin: 0;
 }
@@ -102,27 +107,25 @@
 }
 
 .direction-card {
-  border: 1px solid var(--border-light);
+  border: 1px solid #B0B0B0;
   text-decoration: none;
-  color: var(--text-dark);
-  background: var(--bg-white);
+  color: transparent;
+  background: #D1D1D1;
   transition: all 0.2s;
   overflow: hidden;
   display: block;
 }
 
 .direction-card:hover {
-  border-color: var(--primary-navy);
-  box-shadow: var(--shadow-md);
+  border-color: #6B6B6B;
+  box-shadow: none;
 }
 
 .direction-img {
   width: 100%;
   height: 180px;
-  object-fit: cover;
-  background: #E8ECF2;
-  border-bottom: 1px solid var(--border-light);
   display: block;
+  background: #9CA3AF;
 }
 
 .direction-text {
@@ -131,19 +134,25 @@
 
 .direction-text h3 {
   margin: 0 0 0.4rem 0;
-  color: var(--primary-navy);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   font-size: 1.05rem;
 }
 
 .direction-text p {
   font-size: 0.9rem;
-  color: var(--secondary-gray);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   line-height: 1.5;
   margin-bottom: 0.8rem;
 }
 
 .direction-link-text {
-  color: var(--primary-navy);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   font-weight: 600;
   font-size: 0.85rem;
   transition: all 0.3s ease;
@@ -157,7 +166,8 @@
 }
 
 .direction-card:hover .direction-link-text {
-  color: var(--secondary-gray);
+  color: transparent;
+  background-color: #D1D1D1;
 }
 
 .direction-card:hover .direction-link-text::after {
@@ -172,18 +182,16 @@
 }
 
 .info-card {
-  border: 1px solid var(--border-light);
-  background: var(--bg-white);
+  border: 1px solid #B0B0B0;
+  background: #D1D1D1;
   overflow: hidden;
 }
 
 .info-card-img {
   width: 100%;
   height: 140px;
-  object-fit: cover;
-  background: #E8ECF2;
-  border-bottom: 1px solid var(--border-light);
   display: block;
+  background: #9CA3AF;
 }
 
 .info-card-body {
@@ -193,7 +201,9 @@
 .info-card h3 {
   margin: 0 0 1rem 0;
   font-size: 1rem;
-  color: var(--primary-navy);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .info-card ul {
@@ -206,11 +216,12 @@
   margin-bottom: 0;
 }
 
-/* Главное изменение: ссылки выглядят как ссылки */
 .info-card ul li a {
   display: block;
   text-decoration: none;
-  color: var(--primary-navy);                /* синий цвет, как у гиперссылок */
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   font-weight: 500;
   padding: 0.5rem 0.8rem;
   border-left: 3px solid transparent;
@@ -218,10 +229,9 @@
 }
 
 .info-card ul li a:hover {
-  color: #0d1b2a;
-  background: #F0F4FA;
-  border-left-color: var(--primary-navy);
-  border-bottom-color: var(--primary-navy);
+  background: #D1D1D1;
+  border-left-color: #6B6B6B;
+  border-bottom-color: #6B6B6B;
 }
 
 /* FAQ */
@@ -232,19 +242,19 @@
 }
 
 .faq-item {
-  border: 1px solid var(--border-light);
+  border: 1px solid #B0B0B0;
 }
 
 .faq-question {
   width: 100%;
   text-align: left;
   padding: 1rem 1.2rem;
-  background: #FAFBFC;
+  background: #F0F0F0;
   border: none;
   font-family: var(--font-base);
   font-size: 1rem;
   font-weight: 600;
-  color: var(--primary-navy);
+  color: transparent;
   cursor: pointer;
   display: flex;
   justify-content: space-between;
@@ -254,14 +264,15 @@
 }
 
 .faq-question:hover {
-  background: #F0F4FA;
+  background: #D1D1D1;
 }
 
 .faq-question::after {
   content: '+';
   font-size: 1.3rem;
   font-weight: 400;
-  color: var(--secondary-gray);
+  color: transparent;
+  background-color: #F0F0F0;
   margin-left: 1rem;
   flex-shrink: 0;
 }
@@ -273,7 +284,9 @@
 .faq-answer {
   display: none;
   padding: 1.2rem;
-  color: var(--text-medium);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-top: 1px solid #A0A0A0;
   font-size: 0.95rem;
   line-height: 1.6;
 }
@@ -288,8 +301,8 @@
 
 /* БЛОК ЗАПИСИ НА ГЛАВНОЙ */
 .appointment-promo {
-  border: 2px solid var(--primary-navy);
-  background: #FAFBFC;
+  border: 2px solid #6B6B6B;
+  background: #D1D1D1;
   padding: 2rem;
   text-align: center;
 }
@@ -297,10 +310,14 @@
 .appointment-promo h2 {
   border-bottom: none;
   margin-bottom: 0.8rem;
+  background-color: #F0F0F0;
+  color: transparent;
 }
 
 .appointment-promo p {
   font-size: 0.95rem;
-  color: var(--secondary-gray);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   margin-bottom: 1.5rem;
 }

@@ -1,6 +1,5 @@
-/* patients.css — стили страницы "Пациентам и посетителям" с адаптивом */
+/* patients.css — стили страницы "Пациентам и посетителям" */
 
-/* Защита от выхода за экран */
 .content,
 .card,
 .info-block,
@@ -17,7 +16,6 @@
   overflow: hidden;
 }
 
-/* Информационные блоки с картинкой */
 .info-block {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -37,19 +35,24 @@
 .info-image {
   width: 100%;
   height: 280px;
-  object-fit: cover;
-  background: #E8ECF2;
-  border: 1px solid var(--border-light);
+  background: #9CA3AF;
+  border: 1px solid #B0B0B0;
 }
 
 .info-text h3 {
   margin: 0 0 0.8rem;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .info-text p,
 .info-text li {
   font-size: 0.95rem;
   line-height: 1.7;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 /* Правила */
@@ -60,26 +63,31 @@
 }
 
 .rule-card {
-  border: 1px solid var(--border-light);
+  border: 1px solid #B0B0B0;
   padding: 1.5rem;
-  background: #FAFBFC;
+  background: #D1D1D1;
 }
 
 .rule-card h3 {
   margin: 0 0 0.8rem;
   font-size: 1rem;
-  border-bottom: 1px solid var(--border-light);
+  border-bottom: 1px solid #B0B0B0;
   padding-bottom: 0.5rem;
+  color: transparent;
+  background-color: #F0F0F0;
 }
 
 .rule-card ul {
-  list-style: disc;
-  padding-left: 1.5rem;
+  list-style: none;
+  padding-left: 0;
 }
 
 .rule-card li {
   font-size: 0.9rem;
   margin-bottom: 0.4rem;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 /* Чеклисты */
@@ -90,8 +98,8 @@
 }
 
 .checklist-card {
-  border: 1px solid var(--border-light);
-  background: var(--bg-white);
+  border: 1px solid #B0B0B0;
+  background: #D1D1D1;
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -100,9 +108,8 @@
 .checklist-image {
   width: 100%;
   height: 180px;
-  object-fit: cover;
-  background: #E8ECF2;
-  border-bottom: 1px solid var(--border-light);
+  background: #9CA3AF;
+  border-bottom: 1px solid #B0B0B0;
 }
 
 .checklist-content {
@@ -115,7 +122,9 @@
 .checklist-content h3 {
   margin: 0 0 1rem 0;
   font-size: 1.05rem;
-  color: var(--primary-navy);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .checklist-content ul {
@@ -127,23 +136,13 @@
 
 .checklist-content ul li {
   font-size: 0.9rem;
-  color: var(--text-medium);
   padding: 0.5rem 0;
-  border-bottom: 1px dotted var(--border-light);
+  border-bottom: 1px dotted #B0B0B0;
   line-height: 1.4;
   position: relative;
-  padding-left: 1.2rem;
-}
-
-.checklist-content ul li::before {
-  content: '';
-  position: absolute;
-  left: 0;
-  top: 0.8rem;
-  width: 6px;
-  height: 6px;
-  background: var(--primary-navy);
-  border-radius: 50%;
+  padding-left: 0;
+  color: transparent;
+  background-color: #F0F0F0;
 }
 
 .checklist-content ul li:last-child {
@@ -152,11 +151,12 @@
 
 .checklist-note {
   font-size: 0.85rem;
-  color: var(--secondary-gray);
   font-style: italic;
   margin: 0;
   padding-top: 0.8rem;
-  border-top: 1px solid var(--border-light);
+  border-top: 1px solid #B0B0B0;
+  color: transparent;
+  background-color: #F0F0F0;
 }
 
 /* Права и обязанности */
@@ -167,26 +167,31 @@
 }
 
 .rights-column {
-  border: 1px solid var(--border-light);
+  border: 1px solid #B0B0B0;
   padding: 1.5rem;
-  background: #FAFBFC;
+  background: #D1D1D1;
 }
 
 .rights-column h3 {
   margin: 0 0 0.8rem;
   font-size: 1rem;
-  border-bottom: 1px solid var(--border-light);
+  border-bottom: 1px solid #B0B0B0;
   padding-bottom: 0.5rem;
+  color: transparent;
+  background-color: #F0F0F0;
 }
 
 .rights-column ul {
-  list-style: disc;
-  padding-left: 1.5rem;
+  list-style: none;
+  padding-left: 0;
 }
 
 .rights-column li {
   font-size: 0.9rem;
   margin-bottom: 0.4rem;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 /* Диеты */
@@ -198,26 +203,32 @@
 }
 
 .diet-card {
-  border: 1px solid var(--border-light);
+  border: 1px solid #B0B0B0;
   padding: 1.2rem;
-  background: #FAFBFC;
+  background: #D1D1D1;
 }
 
 .diet-card h3 {
   margin: 0 0 0.5rem;
   font-size: 0.95rem;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .diet-card p {
   font-size: 0.85rem;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
-/* Адаптивные правки (основное уже в responsive.css, здесь только специфика) */
+/* Адаптивные правки */
 @media (max-width: 768px) {
   .info-block,
   .info-block.reverse {
     grid-template-columns: 1fr;
-    direction: ltr;                 /* убираем reverse */
+    direction: ltr;
   }
   .info-image {
     height: 200px;
@@ -262,3 +273,15 @@
     height: 100px;
   }
 }
+
+.info-image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: #9CA3AF;
+}
+.checklist-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #9CA3AF;
+}
+/* плюс в медиа-запросах убираем height, оставляем aspect-ratio */

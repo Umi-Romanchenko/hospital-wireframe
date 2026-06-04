@@ -5,8 +5,8 @@
 
 /* ========== ШАПКА ========== */
 .header {
-  background: var(--bg-white);
-  border-bottom: 3px solid var(--primary-navy);
+  background: #D1D1D1;
+  border-bottom: 3px solid #b6b6b6;
   padding: 1.5rem 2rem;
   display: flex;
   flex-wrap: nowrap;
@@ -23,27 +23,30 @@
 .logo-img {
   width: 60px;
   height: 60px;
-  object-fit: contain;
   flex-shrink: 0;
 }
 
 .hospital-name h1 {
   font-size: 1.5rem;
   font-weight: 600;
-  color: var(--primary-navy);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
 
 .hospital-name p {
   font-size: 0.9rem;
-  color: var(--secondary-gray);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   margin-top: 0.2rem;
 }
 
 .hot-line-block {
   text-align: right;
-  border-left: 2px solid var(--border-light);
+  border-left: 2px solid #B0B0B0;
   padding-left: 2rem;
   white-space: nowrap;
 }
@@ -51,20 +54,26 @@
 .phone-emergency {
   font-size: 1.4rem;
   font-weight: 700;
-  color: var(--alert-red);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   text-decoration: none;
 }
 
 .phone-info {
   font-size: 1rem;
-  color: var(--primary-navy);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   text-decoration: none;
 }
 
 .hot-line-block span {
   display: block;
   font-size: 0.8rem;
-  color: var(--secondary-gray);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 /* ========== БУРГЕР ========== */
@@ -75,7 +84,7 @@
   align-items: center;
   width: 44px;
   height: 44px;
-  background: var(--primary-navy);
+  background: #6B6B6B;
   border: none;
   border-radius: 4px;
   cursor: pointer;
@@ -87,7 +96,7 @@
   display: block;
   width: 24px;
   height: 2px;
-  background: white;
+  background: #E0E0E0;
   margin: 3px 0;
   transition: 0.3s;
 }
@@ -104,12 +113,12 @@
 
 /* ========== НАВИГАЦИЯ ========== */
 nav {
-  background: var(--primary-navy);
-  border-bottom: 3px solid #CBD5E0;
+  background: #969696;
+  border-bottom: 3px solid #7A7A7A;
   position: sticky;
   top: 0;
   z-index: 100;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  box-shadow: none;
 }
 
 .nav-list {
@@ -124,7 +133,8 @@ nav {
 
 .nav-link {
   display: block;
-  color: white;
+  color: transparent;
+  background-color: #b5b5b5;
   text-decoration: none;
   padding: 0.8rem 1.2rem;
   font-size: 0.95rem;
@@ -137,8 +147,8 @@ nav {
 
 .nav-link:hover,
 .nav-link.active {
-  border-bottom: 3px solid #CBD5E0;
-  background: rgba(255,255,255,0.05);
+  border-bottom: 3px solid #D1D1D1;
+  background: #8A8A8A;
 }
 
 /* ========== САЙДБАР ========== */
@@ -146,43 +156,49 @@ nav {
   padding: 1.2rem;
 }
 
-/* Убираем верхний отступ у всех заголовков в сайдбаре */
 .sidebar .card h3 {
   margin-top: 0;
+  background-color: #F0F0F0;
+  color: transparent;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .sidebar-image {
   width: 100%;
   height: 140px;
-  object-fit: cover;
-  background: #E8ECF2;
   margin-bottom: 0.8rem;
 }
 
 .sidebar-emergency {
   font-weight: 700;
-  color: var(--alert-red);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   font-size: 0.95rem;
 }
 
 .sidebar-note {
   font-size: 0.8rem;
-  color: var(--secondary-gray);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .sidebar-address {
   font-size: 0.85rem;
-  color: var(--text-medium);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 /* ========== ПОДВАЛ ========== */
 footer {
-  background: var(--primary-navy);
-  color: #CBD5E0;
+  background: #858585;
+  color: transparent;
   padding: 2rem;
   font-size: 0.85rem;
   margin-top: 3rem;
-  border-top: 5px solid #CBD5E0;
+  border-top: 5px solid #7A7A7A;
 }
 
 .footer-grid {
@@ -195,24 +211,29 @@ footer {
 
 footer p {
   font-size: 0.85rem;
-  color: #CBD5E0;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   margin-bottom: 0.3rem;
 }
 
 footer a {
-  color: #CBD5E0;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
   text-decoration: none;
 }
 
 footer a:hover {
-  color: white;
+  color: transparent;
+  background-color: #D1D1D1;
   text-decoration: underline;
 }
 
 .footer-bottom {
   margin-top: 2rem;
   text-align: center;
-  border-top: 1px solid #4A5568;
+  border-top: 1px solid #696969;
   padding-top: 1.5rem;
   max-width: 1300px;
   margin-left: auto;
@@ -221,5 +242,33 @@ footer a:hover {
 
 .footer-bottom p {
   font-size: 0.8rem;
-  color: #A0AEC0;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
+}
+/* ... всё как раньше, но меняем фон текста в сайдбаре и шапке на белый */
+.hot-line-block span,
+.hot-line-block a,
+.sidebar .card p,
+.sidebar .card h3,
+.sidebar .card a {
+  background-color: #FFFFFF !important;
+  display: block !important;
+  color: transparent !important;
+  border-bottom: 1px solid #A0A0A0 !important;
+  margin-bottom: 0.3em !important;
+}
+
+/* Для .sidebar-emergency тоже белый */
+.sidebar-emergency {
+  background-color: #FFFFFF !important;
+  color: transparent !important;
+  border-bottom: 1px solid #A0A0A0;
+}
+
+/* Для .sidebar-note и .sidebar-address */
+.sidebar-note, .sidebar-address {
+  background-color: #FFFFFF !important;
+  color: transparent !important;
+  border-bottom: 1px solid #A0A0A0;
 }

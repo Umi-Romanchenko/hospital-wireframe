@@ -1,6 +1,5 @@
-/* appointment.css — стили страницы "Запись и сервисы" с улучшенными ссылками-кнопками */
+/* appointment.css — стили страницы "Запись и сервисы" */
 
-/* Защита от выхода за экран */
 .content,
 .card,
 .services-grid,
@@ -16,7 +15,6 @@
   min-width: 0;
 }
 
-/* Карточки сервисов */
 .services-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -24,26 +22,25 @@
 }
 
 .service-card {
-  border: 1px solid var(--border-light);
+  border: 1px solid #B0B0B0;
   text-decoration: none;
-  color: var(--text-dark);
-  background: var(--bg-white);
+  background: #D1D1D1;
   transition: all 0.2s;
   overflow: hidden;
   display: block;
+  color: transparent;
 }
 
 .service-card:hover {
-  border-color: var(--primary-navy);
-  box-shadow: var(--shadow-md);
+  border-color: #6B6B6B;
+  box-shadow: none;
 }
 
 .service-image {
   width: 100%;
   height: 180px;
-  object-fit: cover;
-  background: #E8ECF2;
-  border-bottom: 1px solid var(--border-light);
+  background: #9CA3AF;
+  border-bottom: 1px solid #B0B0B0;
   display: block;
 }
 
@@ -54,22 +51,27 @@
 .service-content h3 {
   margin: 0 0 0.5rem;
   font-size: 1.05rem;
-  color: var(--primary-navy);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .service-content p {
   font-size: 0.9rem;
-  color: var(--secondary-gray);
   margin-bottom: 0.8rem;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
-/* Ссылка-кнопка с анимацией стрелки */
 .service-link {
-  color: var(--primary-navy);
   font-weight: 600;
   font-size: 0.85rem;
   transition: all 0.3s ease;
   display: inline-block;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .service-link::after {
@@ -79,7 +81,8 @@
 }
 
 .service-card:hover .service-link {
-  color: var(--secondary-gray);
+  color: transparent;
+  background-color: #D1D1D1;
 }
 
 .service-card:hover .service-link::after {
@@ -90,8 +93,8 @@
 .agreement-block {
   margin: 1.5rem 0;
   padding: 1.2rem;
-  background: #FAFBFC;
-  border: 1px solid var(--border-light);
+  background: #D1D1D1;
+  border: 1px solid #B0B0B0;
   border-radius: 3px;
 }
 
@@ -105,15 +108,15 @@
 .step-item {
   text-align: center;
   padding: 1.5rem 1rem;
-  border: 1px solid var(--border-light);
-  background: #FAFBFC;
+  border: 1px solid #B0B0B0;
+  background: #D1D1D1;
 }
 
 .step-number {
   width: 36px;
   height: 36px;
-  background: var(--primary-navy);
-  color: white;
+  background: #6B6B6B;
+  color: transparent;
   font-weight: 700;
   font-size: 1.1rem;
   border-radius: 50%;
@@ -126,20 +129,26 @@
 .step-item h3 {
   margin: 0 0 0.5rem;
   font-size: 0.95rem;
-  color: var(--primary-navy);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .step-item p {
   font-size: 0.85rem;
-  color: var(--secondary-gray);
   line-height: 1.4;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 /* Подзаголовок формы */
 .form-subtitle {
   margin-bottom: 1rem;
-  color: var(--secondary-gray);
   font-size: 1rem;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 /* Улучшаем форму */
@@ -155,7 +164,9 @@ label {
   font-weight: 600;
   font-size: 0.9rem;
   margin-bottom: 0.3rem;
-  color: var(--text-medium);
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 input[type="text"],
@@ -166,11 +177,12 @@ select,
 textarea {
   width: 100%;
   padding: 0.7rem;
-  border: 1px solid var(--border-light);
+  border: 1px solid #B0B0B0;
   font-family: var(--font-base);
-  background: #FAFBFC;
+  background: #F0F0F0;
   border-radius: 3px;
   font-size: 1rem;
+  color: transparent;
 }
 
 input[type="file"] {
@@ -180,16 +192,20 @@ input[type="file"] {
 
 small {
   display: block;
-  color: var(--secondary-gray);
   font-size: 0.8rem;
   margin-top: 0.2rem;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .error-msg {
-  color: var(--alert-red);
   font-size: 0.8rem;
   margin-top: 0.2rem;
   display: none;
+  color: transparent;
+  background-color: #F0F0F0;
+  border-bottom: 1px solid #A0A0A0;
 }
 
 .btn-group {
@@ -322,4 +338,10 @@ small {
   .custom-checkbox .checkbox-text {
     font-size: 0.8rem;
   }
+}
+
+.service-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #9CA3AF;
 }
